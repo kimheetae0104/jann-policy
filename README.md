@@ -2,11 +2,11 @@
 
 Hosting for Jann's App Store-required legal pages.
 
-- [Privacy Policy](https://kimheetae0104.github.io/jann-policy/privacy.html)
-- [Terms of Service](https://kimheetae0104.github.io/jann-policy/terms.html)
+- [개인정보 처리방침](https://kimheetae0104.github.io/jann-policy/privacy.html) · [Privacy Policy (EN)](https://kimheetae0104.github.io/jann-policy/privacy-en.html)
+- [이용약관](https://kimheetae0104.github.io/jann-policy/terms.html) · [Terms of Service (EN)](https://kimheetae0104.github.io/jann-policy/terms-en.html)
 - [Open Source Licenses](https://kimheetae0104.github.io/jann-policy/opensource.html)
 - [Support / About](https://kimheetae0104.github.io/jann-policy/)
 
-App: [JANN — 분자 미식학 기반 레시피](https://apps.apple.com/app/jann/) (출시 예정)
+App: JANN (잔) — 냉장고 재료 관리·유통기한 알림·레시피 추천
 
-Contact: heetae104@gmail.com
+Contact: cobokk2123@gmail.com

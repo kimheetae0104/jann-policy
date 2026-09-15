@@ -1,92 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — Jann</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jann Privacy Policy</title>
 <style>
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.65; }
-h1 { font-size: 28px; border-bottom: 2px solid #d4a373; padding-bottom: 8px; }
-h2 { font-size: 20px; margin-top: 36px; color: #5c4a3a; }
-h3 { font-size: 16px; margin-top: 24px; }
-small { color: #888; }
-a { color: #b27a3a; }
-table { border-collapse: collapse; width: 100%; margin: 16px 0; }
-th, td { border: 1px solid #e6dccb; padding: 8px 10px; text-align: left; font-size: 14px; }
-th { background: #f7f2e8; }
-.note { background: #fffaf0; border-left: 3px solid #d4a373; padding: 12px 16px; margin: 16px 0; }
+body{max-width:760px;margin:0 auto;padding:28px 20px 80px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",sans-serif;line-height:1.7;color:#1f2421;background:#fbfcfb;overflow-wrap:break-word;}
+h1{font-size:28px;margin:.1em 0 .3em;color:#16201b;}
+h2{font-size:20px;margin:1.6em 0 .5em;color:#2e5c45;border-bottom:1px solid #e6ece8;padding-bottom:.3em;}
+h3{font-size:16px;margin:1.1em 0 .4em;color:#3a6b51;}
+p{margin:.8em 0;}
+a{color:#3a8f63;}
+ul,ol{padding-left:1.3em;}
+li{margin:.2em 0;}
+.meta{color:#6b766f;font-size:14px;margin:0 0 1.5em;}
+.note{background:#f0f5f2;border-left:3px solid #3a8f63;padding:12px 16px;margin:16px 0;border-radius:4px;}
+.nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #e6ece8;padding-bottom:14px;margin-bottom:26px;}
+.nav .brand{font-weight:800;font-size:18px;color:#2e5c45;margin-right:auto;text-decoration:none;}
+.nav a{text-decoration:none;font-size:14px;color:#4a5a52;}
+.nav a:hover{color:#3a8f63;}
+.nav .sep{color:#b5beb9;}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid #e6ece8;font-size:13px;color:#8a948e;}
+@media (max-width:600px){body{padding:20px 16px 60px;font-size:15px;}h1{font-size:24px;}}
 </style>
 </head>
 <body>
+<nav class="nav"><a class="brand" href="index.html">Jann</a><a href="privacy-en.html">Privacy Policy</a><a href="terms-en.html">Terms of Service</a><a href="opensource.html">Open Source Licenses</a><span class="sep">|</span><a href="privacy.html" lang="ko">한국어</a></nav>
 
-<h1>Privacy Policy</h1>
-<small>Effective date: 2026-06-09 · Last updated: 2026-06-09 · Version 1.1</small>
+<h1>Privacy Policy (Jann)</h1>
+<p class="meta">Effective date: May 30, 2026 · Last revised: September 16, 2026</p>
 
-<p>This Privacy Policy describes how <strong>Heetae Kim</strong> ("we", "us", "Jann") collects, uses, stores, and shares personal information when you use the Jann mobile application (the "App"). This English version is provided for users outside the Republic of Korea; the Korean version remains the controlling text where any conflict arises (<a href="privacy.html">한국어 보기</a>).</p>
+<p>This Privacy Policy explains how the mobile app “Jann” (잔) (the “Service”) collects, uses, entrusts, and retains users’ personal information. It is an English translation of the <a href="privacy.html">Korean version</a>, which prevails if the two differ.</p>
 
 <div class="note">
-<strong>TL;DR.</strong> Jann processes ingredient photos entirely on your device. Only your AI-recipe requests (anonymized ingredient names, never photos) are sent to OpenAI, with your explicit one-time consent. We do not sell your data, do not run cross-app tracking, and serve only non-personalized ads.
+<strong>Summary</strong>
+<ul>
+<li>Your fridge ingredient list, expiry dates, saved recipes, and ingredient photos are stored only on your device.</li>
+<li>AI features work only if you agree to “Use AI features”; when you use them, ingredient names and photos are sent to OpenAI.</li>
+<li>Usage statistics (Firebase Analytics) are collected only if you agree to “Send usage statistics”.</li>
+<li>We serve only non-personalized ads and do not track you across apps.</li>
+</ul>
 </div>
 
-<h2>1. Data Controller</h2>
-<p>Heetae Kim, individual developer<br>
-Contact: cobokk2123@gmail.com<br>
-Support: cobokk2123@gmail.com<br>
-Location: Republic of Korea</p>
+<h2>1. Personal Information We Collect</h2>
+<p>a. <strong>Required (when you sign in)</strong>: email address, user name, profile photo URL, authentication identifier (provided by Apple/Google/Kakao)<br>
+If you use the app via “Browse without signing in”, none of this is collected.</p>
+<p>b. <strong>Collected automatically (always)</strong>: device information, crash logs, and device information needed to display ads (only non-personalized ads are served, and there is no cross-app tracking)</p>
+<p>c. <strong>Collected automatically (only with consent)</strong>: screen and feature usage events, anonymous app instance identifier — collected only if you agree to “Send usage statistics”.</p>
+<p>d. <strong>User input</strong>: ingredient names, photos (camera/photo library)</p>
 
-<h2>2. What We Collect and Why</h2>
-<table>
-<tr><th>Data type</th><th>Purpose</th><th>Legal basis (GDPR Art. 6)</th><th>Retention</th></tr>
-<tr><td>Email, name, photo URL (from Apple / Google / Kakao sign-in)</td><td>Account identification</td><td>Performance of contract</td><td>Until account deletion</td></tr>
-<tr><td>Ingredient list (text, not photos)</td><td>AI recipe generation</td><td>Consent (one-time AI modal)</td><td>30 days at OpenAI; deleted from our servers immediately after response</td></tr>
-<tr><td>Photos for ingredient recognition</td><td>On-device YOLO inference only</td><td>—</td><td>Photos never leave your device</td></tr>
-<tr><td>Device IDFA / Ad ID</td><td>Non-personalized Google AdMob</td><td>Legitimate interest (npa=1)</td><td>Per Google AdMob policy</td></tr>
-<tr><td>App version, OS version, locale (in error logs)</td><td>Crash diagnostics</td><td>Legitimate interest</td><td>90 days</td></tr>
-</table>
-
-<h2>3. International Data Transfers</h2>
-<p>If you reside in the EU, UK, or Switzerland and use the AI recipe feature, your anonymized ingredient list is transferred to <strong>OpenAI, L.L.C.</strong> (United States) via a Cloudflare Workers proxy operated by us. OpenAI is committed to the EU-U.S. Data Privacy Framework (DPF); transfers rely on this DPF certification together with Standard Contractual Clauses (2021/914/EU) where applicable. We do not transfer any image data internationally.</p>
-
-<h2>4. Your Rights</h2>
-<p>Depending on your jurisdiction, you have the following rights:</p>
+<h3>Information stored only on your device</h3>
 <ul>
-<li><strong>EU / UK (GDPR / UK GDPR):</strong> access, rectification, erasure, restriction, portability, objection, and the right to lodge a complaint with your local data protection authority.</li>
-<li><strong>California (CCPA / CPRA):</strong> know, delete, correct, opt-out of "sale" or "sharing", and limit use of sensitive personal information. <em>We do not sell your personal information.</em></li>
-<li><strong>Republic of Korea (PIPA):</strong> access, correction, deletion, and consent withdrawal.</li>
-<li><strong>Other jurisdictions:</strong> users in China (PIPL), Japan (APPI), Brazil (LGPD), Canada (PIPEDA), or other regions may have additional rights under local law. We honor verifiable requests on the same email channel below.</li>
-</ul>
-<p>To exercise any right, email <strong>cobokk2123@gmail.com</strong> with subject line "Privacy Request — [region]". We respond within 30 days.</p>
-
-<h2>5. Account Deletion</h2>
-<p>You can delete your account in-app at <em>Me → Delete account</em>. This permanently removes your stored ingredients, saved recipes, and profile. Deletion is irreversible and cannot be restored.</p>
-
-<h2>6. Children</h2>
-<p>Jann is not directed to children under 13 (or under 16 in the EEA). We do not knowingly collect data from such children. If you believe a child has provided us data, contact us and we will delete it.</p>
-
-<h2>7. Cookies and Tracking</h2>
-<p>The mobile app does not use cookies. We do not perform cross-app or cross-website tracking; Apple App Tracking Transparency (ATT) is not requested because we do not track. AdMob serves only non-personalized ads (parameter <code>npa=1</code>).</p>
-
-<h2>8. Third-Party Services</h2>
-<p>The following processors may receive limited data:</p>
-<ul>
-<li><strong>Apple Inc.</strong> — Sign in with Apple (account)</li>
-<li><strong>Google LLC</strong> — Google Sign-In, Firebase Auth, Google AdMob (non-personalized)</li>
-<li><strong>Kakao Corp.</strong> — Kakao login (Korean-locale users only)</li>
-<li><strong>OpenAI, L.L.C.</strong> — AI recipe text generation (ingredient names only, with explicit consent)</li>
-<li><strong>Cloudflare, Inc.</strong> — Edge proxy to OpenAI; no persistent storage</li>
+<li>Your fridge ingredient list (name, expiry date, category), saved recipes, ingredient photos, and AI usage counts are stored only on your device and are not sent to the operator’s servers, whether or not you are signed in.</li>
+<li>Receipt recognition, expiry-date text recognition, and basic ingredient recognition run on your device (Apple Vision and Core ML); photos do not leave your device during this processing.</li>
 </ul>
 
-<h2>9. Security</h2>
-<p>We transmit data over HTTPS only (App Transport Security enforced). Apple Sign In uses CSPRNG-generated nonces with SHA-256 hashing. Secrets are managed via environment variables (Cloudflare Workers, Firebase Cloud Functions); the App Store binary itself contains no API keys.</p>
+<h2>2. Purposes of Collection and Use</h2>
+<p>a. Identifying members and keeping you signed in</p>
+<p>b. Providing AI-based ingredient recognition and recipe recommendations</p>
+<p>c. Managing free AI usage (monthly counts) — currently 15 AI recipe generations and 30 AI photo recognitions per month are free; usage counts are stored on your device.</p>
+<p>d. Service improvement and statistical analysis — only if you agree to “Send usage statistics”.</p>
+<p>e. Diagnosing app errors and improving stability</p>
+<p>f. Displaying ads</p>
+<p>g. Expiry reminders and weekly summary notifications — these are local notifications scheduled on your device; no push server is used. You can turn them off at any time in iOS Settings.</p>
 
-<h2>10. Changes to This Policy</h2>
-<p>Material changes will be announced via the App Store What's New screen and in-app notice at least 7 days before they take effect.</p>
+<h2>3. Third-Party Provision and Entrusted Processing</h2>
+<p>We do not sell personal information. The Service entrusts the processing of personal information to the following third parties.</p>
 
-<h2>11. Governing Law &amp; Dispute Resolution</h2>
-<p>This Privacy Policy is governed by the laws of the Republic of Korea, except where mandatory local consumer-protection or data-protection law applies to you. You may bring claims in the courts of your residence or in the Seoul Central District Court.</p>
+<h3>a. OpenAI (United States)</h3>
+<ul>
+<li>Data: images you capture or select, ingredient names</li>
+<li>Purpose: GPT-4o-based ingredient recognition and recipe generation</li>
+<li>When sent: when you generate an AI recipe (ingredient names), and when on-device recognition finds no ingredients and AI photo recognition is used (photo)</li>
+<li>Retention: kept for up to 30 days under OpenAI’s API policy, then deleted automatically; not used for model training.</li>
+<li>Legal basis: your consent (Me → Settings “Use AI features”) — all basic features remain available without it.</li>
+</ul>
 
-<hr>
-<p><small>© 2026 Heetae Kim · Korean Copyright Commission Registration C-2026-023193 · <a href="terms-en.html">Terms of Service</a> · <a href="opensource.html">Open Source Licenses</a></small></p>
+<h3>b. Firebase Authentication (Google LLC, United States)</h3>
+<ul>
+<li>Data: authentication identifier, email</li>
+<li>Purpose: sign-in authentication and session management</li>
+<li>Legal basis: performance of contract (required to provide member services)</li>
+</ul>
 
+<h3>c. Firebase Crashlytics (Google LLC, United States)</h3>
+<ul>
+<li>Data: crash and error logs, device/OS/app version information (no personal information such as photos or ingredient names)</li>
+<li>Purpose: diagnosing app errors and improving stability</li>
+<li>Legal basis: performance of the service contract (the minimum information needed to fix errors and keep the app stable) — names, emails, photos, and ingredient names are not included.</li>
+</ul>
+
+<h3>d. Firebase Analytics (Google LLC, United States)</h3>
+<ul>
+<li>Data: screen and feature usage events (e.g., adding an ingredient, opening a recipe), device and app version, anonymous app instance identifier (no photos, ingredient names, or personal information)</li>
+<li>Purpose: analyzing and improving how the Service is used</li>
+<li>Retention: per the Google Analytics data retention setting</li>
+<li>Legal basis: your consent (Me → Settings “Send usage statistics”) — nothing is collected without consent, and you can turn it off at any time in Me → Settings even after agreeing.</li>
+</ul>
+
+<h3>e. Cloudflare (United States)</h3>
+<ul>
+<li>Data: data passed through temporarily when OpenAI is called</li>
+<li>Purpose: API proxy and security relay (not stored)</li>
+</ul>
+
+<h3>f. Kakao (Republic of Korea)</h3>
+<ul>
+<li>Data: Kakao login identifier</li>
+<li>Purpose: Kakao account authentication</li>
+</ul>
+
+<h3>g. Google AdMob (Google LLC, United States)</h3>
+<ul>
+<li>Data: device and app information needed for ad requests</li>
+<li>Purpose: displaying in-app banner and interstitial ads</li>
+<li>Only non-personalized ads are requested. We do not request App Tracking Transparency (ATT) permission and do not use the advertising identifier (IDFA) for cross-app tracking. Where consent is legally required (e.g., the EU), Google’s consent screen is shown.</li>
+</ul>
+
+<h3>h. Firebase App Check (Google LLC, United States)</h3>
+<ul>
+<li>Data: app and device integrity tokens (based on Apple DeviceCheck/App Attest; no personal information)</li>
+<li>Purpose: confirming that AI requests come from the genuine app, to prevent abuse</li>
+</ul>
+
+<h3>External shopping links</h3>
+<p>When you tap a Coupang or Kurly search link for a missing ingredient, that external site (or app) opens with the ingredient name as the search term. Any further processing is governed by that site’s privacy policy.</p>
+
+<h2>4. Retention and Destruction</h2>
+<p>a. When you delete your account, all personal information is destroyed immediately. Your sign-in account is deleted (for Kakao, the connection is unlinked), and the fridge ingredients, saved recipes, photos, consent settings, and AI usage counts stored on your device are deleted as well.</p>
+<p>b. However, information that must be kept under applicable law is kept for the required period and then destroyed.</p>
+<p>c. Signing out also deletes the fridge ingredients, saved recipes, photos, AI consent setting, and AI usage counts stored on your device.</p>
+<p>d. Data created via “Browse without signing in” exists only on your device and is deleted when you delete the app. The operator does not back up on-device data.</p>
+<p>e. Information held by entrusted processors follows each processor’s retention period described in Section 3.</p>
+
+<h2>5. Your Rights</h2>
+<p>a. You may access, correct, or delete your personal information at any time.</p>
+<p>b. You can delete your account immediately in the Me tab → Delete account.</p>
+<p>c. You can turn AI feature consent and usage statistics consent on or off independently at any time in Me → Settings.</p>
+<p>d. For any other request, email the privacy officer below and we will handle it without delay. Depending on where you live (e.g., the EU/UK or California), you may have additional rights under local law, which you can exercise through the same email.</p>
+
+<h2>6. Security Measures</h2>
+<p>a. Authentication tokens are stored in a secure system area.</p>
+<p>b. All external communication is encrypted with HTTPS.</p>
+<p>c. Account information such as email or name is not sent with AI requests.</p>
+
+<h2>7. Children Under 14</h2>
+<p>The Service does not collect personal information from children under 14.</p>
+
+<h2>8. Privacy Officer</h2>
+<ul>
+<li>Email: <a href="mailto:cobokk2123@gmail.com">cobokk2123@gmail.com</a></li>
+</ul>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, we will notify you through an in-app notice and the effective date.</p>
+
+<footer>
+<a href="terms-en.html">Terms of Service</a> · <a href="opensource.html">Open Source Licenses</a> · <a href="privacy.html">개인정보 처리방침 (한국어)</a>
+</footer>
 </body>
 </html>

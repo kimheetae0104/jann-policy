@@ -28,7 +28,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid #e6ece8;font-size:1
 <nav class="nav"><a class="brand" href="index.html">Jann</a><a href="privacy-en.html">Privacy Policy</a><a href="terms-en.html">Terms of Service</a><a href="opensource.html">Open Source Licenses</a><span class="sep">|</span><a href="privacy.html" lang="ko">한국어</a></nav>
 
 <h1>Privacy Policy (Jann)</h1>
-<p class="meta">Effective date: May 30, 2026 · Last revised: September 16, 2026</p>
+<p class="meta">Effective date: May 30, 2026 · Last revised: December 23, 2026</p>
 
 <p>This Privacy Policy explains how the mobile app “Jann” (잔) (the “Service”) collects, uses, entrusts, and retains users’ personal information. It is an English translation of the <a href="privacy.html">Korean version</a>, which prevails if the two differ.</p>
 
@@ -36,7 +36,8 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid #e6ece8;font-size:1
 <strong>Summary</strong>
 <ul>
 <li>Your fridge ingredient list, expiry dates, saved recipes, and ingredient photos are stored only on your device.</li>
-<li>AI features work only if you agree to “Use AI features”; when you use them, ingredient names and photos are sent to OpenAI.</li>
+<li>AI features work only if you agree to “Use AI features”; when you use them, ingredient names and cooking conditions are sent to OpenAI through a relay server (Cloudflare). Photos are not sent.</li>
+<li>To enforce AI usage limits, the relay server temporarily stores hashes of an installation identifier and your IP address, along with request counts.</li>
 <li>Usage statistics (Firebase Analytics) are collected only if you agree to “Send usage statistics”.</li>
 <li>We serve only non-personalized ads and do not track you across apps.</li>
 </ul>
@@ -47,18 +48,20 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid #e6ece8;font-size:1
 If you use the app via “Browse without signing in”, none of this is collected.</p>
 <p>b. <strong>Collected automatically (always)</strong>: device information, crash logs, and device information needed to display ads (only non-personalized ads are served, and there is no cross-app tracking)</p>
 <p>c. <strong>Collected automatically (only with consent)</strong>: screen and feature usage events, anonymous app instance identifier — collected only if you agree to “Send usage statistics”.</p>
-<p>d. <strong>User input</strong>: ingredient names, photos (camera/photo library)</p>
+<p>d. <strong>Collected automatically (only when you generate an AI recipe)</strong>: a random installation identifier created by the app, your IP address, and request counts — the identifier and IP address are stored only as hashes.</p>
+<p>e. <strong>User input</strong>: ingredient names, photos (camera/photo library), purchase amounts and the receipt line they came from, records of ingredients eaten or thrown away</p>
 
 <h3>Information stored only on your device</h3>
 <ul>
-<li>Your fridge ingredient list (name, expiry date, category), saved recipes, ingredient photos, and AI usage counts are stored only on your device and are not sent to the operator’s servers, whether or not you are signed in.</li>
-<li>Receipt recognition, expiry-date text recognition, and basic ingredient recognition run on your device (Apple Vision and Core ML); photos do not leave your device during this processing.</li>
+<li>Your fridge ingredient list (name, expiry date, category), saved recipes, ingredient photos, and purchase amounts and records are stored only on your device and are not sent to the operator’s servers, whether or not you are signed in.</li>
+<li>When you generate an AI recipe, the names of the ingredients you selected are sent as described in Section 3, items a and e.</li>
+<li>Receipt recognition, expiry-date text recognition, and ingredient photo recognition all run on your device; photos do not leave your device.</li>
 </ul>
 
 <h2>2. Purposes of Collection and Use</h2>
 <p>a. Identifying members and keeping you signed in</p>
-<p>b. Providing AI-based ingredient recognition and recipe recommendations</p>
-<p>c. Managing free AI usage (monthly counts) — currently 15 AI recipe generations and 30 AI photo recognitions per month are free; usage counts are stored on your device.</p>
+<p>b. Providing ingredient recognition (on your device), recipe recommendations, and AI recipe generation</p>
+<p>c. Managing free AI usage (monthly counts) — currently 15 AI recipe generations per month are free. Usage counts are stored on your device, and the relay server separately counts requests to prevent abuse.</p>
 <p>d. Service improvement and statistical analysis — only if you agree to “Send usage statistics”.</p>
 <p>e. Diagnosing app errors and improving stability</p>
 <p>f. Displaying ads</p>
@@ -69,10 +72,10 @@ If you use the app via “Browse without signing in”, none of this is collecte
 
 <h3>a. OpenAI (United States)</h3>
 <ul>
-<li>Data: images you capture or select, ingredient names</li>
-<li>Purpose: GPT-4o-based ingredient recognition and recipe generation</li>
-<li>When sent: when you generate an AI recipe (ingredient names), and when on-device recognition finds no ingredients and AI photo recognition is used (photo)</li>
-<li>Retention: kept for up to 30 days under OpenAI’s API policy, then deleted automatically; not used for model training.</li>
+<li>Data: ingredient names, cooking time, and difficulty contained in an AI recipe request (photos are not sent)</li>
+<li>Purpose: AI recipe generation</li>
+<li>When sent: when you run AI recipe generation</li>
+<li>Retention: in principle kept for up to 30 days under OpenAI’s API policy (except where longer retention is needed for legal or safety reasons); not used for model training.</li>
 <li>Legal basis: your consent (Me → Settings “Use AI features”) — all basic features remain available without it.</li>
 </ul>
 
@@ -80,6 +83,7 @@ If you use the app via “Browse without signing in”, none of this is collecte
 <ul>
 <li>Data: authentication identifier, email</li>
 <li>Purpose: sign-in authentication and session management</li>
+<li>Retention: until you delete your account. After that, Google removes the data, including backups, within 180 days. IP addresses logged at sign-in are kept for a few weeks.</li>
 <li>Legal basis: performance of contract (required to provide member services)</li>
 </ul>
 
@@ -87,6 +91,7 @@ If you use the app via “Browse without signing in”, none of this is collecte
 <ul>
 <li>Data: crash and error logs, device/OS/app version information (no personal information such as photos or ingredient names)</li>
 <li>Purpose: diagnosing app errors and improving stability</li>
+<li>Retention: the removal process starts after 90 days.</li>
 <li>Legal basis: performance of the service contract (the minimum information needed to fix errors and keep the app stable) — names, emails, photos, and ingredient names are not included.</li>
 </ul>
 
@@ -94,14 +99,17 @@ If you use the app via “Browse without signing in”, none of this is collecte
 <ul>
 <li>Data: screen and feature usage events (e.g., adding an ingredient, opening a recipe), device and app version, anonymous app instance identifier (no photos, ingredient names, or personal information)</li>
 <li>Purpose: analyzing and improving how the Service is used</li>
-<li>Retention: per the Google Analytics data retention setting</li>
+<li>Retention: user-level data is kept for up to 14 months and then deleted (Google Analytics data retention setting). Aggregated statistics that do not identify you may be kept longer.</li>
 <li>Legal basis: your consent (Me → Settings “Send usage statistics”) — nothing is collected without consent, and you can turn it off at any time in Me → Settings even after agreeing.</li>
 </ul>
 
 <h3>e. Cloudflare (United States)</h3>
 <ul>
-<li>Data: data passed through temporarily when OpenAI is called</li>
-<li>Purpose: API proxy and security relay (not stored)</li>
+<li>Data: the content of AI recipe requests (relayed only, not stored), hashed values of a random installation identifier created by the app and of your IP address, and request counts</li>
+<li>Purpose: relaying requests to OpenAI, managing AI usage limits, and preventing abuse</li>
+<li>Retention: the hashed installation identifier and monthly counts are deleted at the first AI request received after that month ends; the hashed IP address and daily counts are deleted at the first AI request received after that day ends. The original IP address and installation identifier are not stored.</li>
+<li>The installation identifier is not an advertising identifier or member information, and it is not passed to OpenAI.</li>
+<li>The relay server accepts text requests only. It rejects requests that contain photos and does not pass them to OpenAI.</li>
 </ul>
 
 <h3>f. Kakao (Republic of Korea)</h3>
@@ -114,6 +122,7 @@ If you use the app via “Browse without signing in”, none of this is collecte
 <ul>
 <li>Data: device and app information needed for ad requests</li>
 <li>Purpose: displaying in-app banner and interstitial ads</li>
+<li>Retention: per the <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
 <li>Only non-personalized ads are requested. We do not request App Tracking Transparency (ATT) permission and do not use the advertising identifier (IDFA) for cross-app tracking. Where consent is legally required (e.g., the EU), Google’s consent screen is shown.</li>
 </ul>
 
@@ -121,17 +130,27 @@ If you use the app via “Browse without signing in”, none of this is collecte
 <ul>
 <li>Data: app and device integrity tokens (based on Apple DeviceCheck/App Attest; no personal information)</li>
 <li>Purpose: confirming that AI requests come from the genuine app, to prevent abuse</li>
+<li>Retention: the attestation material used for the check is not retained; the resulting token is valid for up to 7 days.</li>
+</ul>
+
+<h3>Overseas transfer of personal information</h3>
+<p>All of the processors above except Kakao are located outside Korea. Information is transferred as follows, either to perform the service contract (Article 28-8(1)3 of Korea’s Personal Information Protection Act) or with your consent. The data, purposes, and retention periods are those listed for each processor above.</p>
+<ul>
+<li><strong>OpenAI</strong> — Country: United States. When and how: sent over an encrypted connection each time you generate an AI recipe. Contact: privacy@openai.com. How to refuse: turn off “Use AI features” in Me → Settings and nothing is sent; only AI recipes become unavailable.</li>
+<li><strong>Cloudflare, Inc.</strong> — Country: the United States and other countries where Cloudflare has data centers. When and how: sent over an encrypted connection each time you generate an AI recipe. Contact: dpo@cloudflare.com. How to refuse and the effect: same as OpenAI.</li>
+<li><strong>Google LLC</strong> (Firebase Authentication, Crashlytics, Analytics, App Check, AdMob) — Country: the United States and other countries where Google has data centers. When and how: sent over an encrypted connection when you sign in, when an error occurs, when an ad loads, when you use AI features, and when you use the app after agreeing to usage statistics. Contact: as described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. How to refuse: use the app without signing in, or turn off “Send usage statistics” and “Use AI features” in Me → Settings. Error diagnosis and ads are needed to run the free service and cannot be turned off separately; if you do not want them, you can stop the transfer by deleting the app.</li>
 </ul>
 
 <h3>External shopping links</h3>
-<p>When you tap a Coupang or Kurly search link for a missing ingredient, that external site (or app) opens with the ingredient name as the search term. Any further processing is governed by that site’s privacy policy.</p>
+<p>When you tap a Coupang or Kurly search link for a missing ingredient, that external site (or app) opens with the ingredient name as the search term. Starting with app version 1.4.4, some Coupang links are Coupang Partners affiliate links. They carry the Company’s partner identifier, which Coupang uses to tell that a visit or purchase came through this app. The Company does not put your name or account information in these links. Any further processing is governed by that site’s privacy policy.</p>
 
 <h2>4. Retention and Destruction</h2>
-<p>a. When you delete your account, all personal information is destroyed immediately. Your sign-in account is deleted (for Kakao, the connection is unlinked), and the fridge ingredients, saved recipes, photos, consent settings, and AI usage counts stored on your device are deleted as well.</p>
+<p>a. When you delete your account, your sign-in account is deleted (for Kakao, the connection is unlinked), and the fridge ingredients, saved recipes, photos, purchase amounts and records, consent settings, and AI usage counts stored on your device are deleted right away. Information held by processors is deleted after the periods described in Section 3.</p>
 <p>b. However, information that must be kept under applicable law is kept for the required period and then destroyed.</p>
 <p>c. Signing out also deletes the fridge ingredients, saved recipes, photos, AI consent setting, and AI usage counts stored on your device.</p>
 <p>d. Data created via “Browse without signing in” exists only on your device and is deleted when you delete the app. The operator does not back up on-device data.</p>
-<p>e. Information held by entrusted processors follows each processor’s retention period described in Section 3.</p>
+<p>e. The random installation identifier used for AI usage limits may remain in your device’s secure storage (Keychain) after you sign out, delete your account, or delete the app. It is not linked to your name or email.</p>
+<p>f. How data is destroyed: the app deletes the files and records on your device, and the relay server deletes the count records from its storage.</p>
 
 <h2>5. Your Rights</h2>
 <p>a. You may access, correct, or delete your personal information at any time.</p>
@@ -143,17 +162,20 @@ If you use the app via “Browse without signing in”, none of this is collecte
 <p>a. Authentication tokens are stored in a secure system area.</p>
 <p>b. All external communication is encrypted with HTTPS.</p>
 <p>c. Account information such as email or name is not sent with AI requests.</p>
+<p>d. The relay server stores the installation identifier and IP address only as hashes, not in their original form.</p>
 
 <h2>7. Children Under 14</h2>
 <p>The Service does not collect personal information from children under 14.</p>
 
 <h2>8. Privacy Officer</h2>
 <ul>
+<li>Contact: Jann operator (responsible for privacy and related complaints)</li>
 <li>Email: <a href="mailto:cobokk2123@gmail.com">cobokk2123@gmail.com</a></li>
 </ul>
 
 <h2>9. Changes</h2>
-<p>If this policy changes, we will notify you through an in-app notice and the effective date.</p>
+<p>If this policy changes, we will post the change with its revision date on this page and in the app’s privacy policy.</p>
+<p>Revised December 23, 2026: updated to match how the app actually works — photos are not sent with AI requests, the usage-count information stored by the relay server, overseas transfers and retention periods, and Coupang Partners links.</p>
 
 <footer>
 <a href="terms-en.html">Terms of Service</a> · <a href="opensource.html">Open Source Licenses</a> · <a href="privacy.html">개인정보 처리방침 (한국어)</a>

@@ -7,9 +7,9 @@ from html.parser import HTMLParser
 VOID = {"meta", "link", "br", "img", "hr", "input"}
 MUST = {
     "privacy.html": ["사진은 전송하지 않습니다", "해시", "개인정보의 국외 이전", "dpo@cloudflare.com", "privacy@openai.com",
-                     "쿠팡 파트너스", "파기 방법", "개인정보 보호책임자", "2026년 12월 23일"],
+                     "쿠팡 파트너스", "파기 방법", "담당 부서: Jann 개인정보 보호 담당", "2026년 12월 23일"],
     "privacy-en.html": ["Photos are not sent", "hashes", "Overseas transfer", "dpo@cloudflare.com", "privacy@openai.com",
-                        "Coupang Partners", "How data is destroyed", "Privacy Officer", "December 23, 2026"],
+                        "Coupang Partners", "How data is destroyed", "Department: Jann Privacy", "December 23, 2026"],
     "terms.html": ["일정액의 수수료를 제공받습니다", "월 15회", "2026년 12월 23일"],
     "terms-en.html": ["receives a commission", "15 AI recipe generations", "December 23, 2026"],
 }
